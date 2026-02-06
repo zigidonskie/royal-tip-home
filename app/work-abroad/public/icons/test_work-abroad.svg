@@ -1,0 +1,22 @@
+import { render, screen } from "@testing-library/react";
+import WorkAbroadIcon from "./work-abroad";
+
+describe("WorkAbroadIcon", () => {
+    it("renders the image with correct alt text", () => {
+        render(<WorkAbroadIcon />);
+        const img = screen.getByAltText("Work Abroad");
+        expect(img).toBeInTheDocument();
+    });
+
+    it("renders the image with correct src", () => {
+        render(<WorkAbroadIcon />);
+        const img = screen.getByAltText("Work Abroad");
+        expect(img).toHaveAttribute("src", "/icons/work-abroad.svg");
+    });
+
+    it("applies correct styling classes", () => {
+        render(<WorkAbroadIcon />);
+        const img = screen.getByAltText("Work Abroad");
+        expect(img).toHaveClass("w-16", "h-16", "text-amber-500");
+    });
+});

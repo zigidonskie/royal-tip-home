@@ -1,0 +1,59 @@
+<parameter name="content"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Royal Crown Base -->
+  <path d="M40 140 L40 90 C40 70 60 55 80 50 L120 50 C140 55 160 70 160 90 L160 140" 
+        stroke="url(#royalGradient)" stroke-width="8" fill="none" stroke-linecap="round"/>
+  
+  <!-- Crown Points -->
+  <path d="M50 90 L50 60 L65 80 L80 50 L95 80 L105 55 L120 80 L135 50 L150 60 L150 90" 
+        stroke="url(#royalGradient)" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Crown Band -->
+  <path d="M45 140 L45 125 L155 125 L155 140" 
+        stroke="url(#royalGradient)" stroke-width="6" fill="url(#crownFill)" stroke-linecap="round"/>
+  
+  <!-- Center Diamond/Jewel -->
+  <path d="M100 90 L115 110 L100 130 L85 110 Z" fill="url(#diamondGradient)"/>
+  
+  <!-- Side Jewels -->
+  <circle cx="65" cy="115" r="8" fill="url(#jewelGradient)"/>
+  <circle cx="135" cy="115" r="8" fill="url(#jewelGradient)"/>
+  
+  <!-- Decorative flourishes -->
+  <path d="M30 140 Q20 140 20 130 Q20 120 30 120" 
+        stroke="url(#royalGradient)" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M170 140 Q180 140 180 130 Q180 120 170 120" 
+        stroke="url(#royalGradient)" stroke-width="4" fill="none" stroke-linecap="round"/>
+  
+  <!-- Text: Royal Tip Home -->
+  <text x="100" y="175" text-anchor="middle" font-family="Georgia, serif" font-size="14" 
+        font-weight="bold" fill="#1a1a2e">ROYAL TIP HOME</text>
+  
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="royalGradient" x1="0%" y1="0%" x2="200%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="25%" stop-color="#F4D03F"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="75%" stop-color="#C9A227"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+    
+    <linearGradient id="crownFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F4D03F" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.1"/>
+    </linearGradient>
+    
+    <linearGradient id="diamondGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8F4F8"/>
+      <stop offset="50%" stop-color="#B4D4E7"/>
+      <stop offset="100%" stop-color="#7BA3C7"/>
+    </linearGradient>
+    
+    <linearGradient id="jewelGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E74C3C"/>
+      <stop offset="50%" stop-color="#C0392B"/>
+      <stop offset="100%" stop-color="#922B21"/>
+    </linearGradient>
+  </defs>
+</svg>
+</parameter>

@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Mac system files
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Vercel
+.vercel/

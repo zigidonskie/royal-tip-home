@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-charcoal bg-cream;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-primary;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-8 py-4 bg-amber-400 text-white font-medium rounded-full
+           hover:bg-amber-500 transition-all duration-300
+           shadow-lg hover:shadow-xl transform hover:-translate-y-0.5
+           min-h-[52px] flex items-center justify-center;
+  }
+
+  .btn-secondary {
+    @apply px-8 py-4 border-2 border-amber-300/50 text-amber-700 font-medium rounded-full
+           hover:bg-amber-300 hover:text-white transition-all duration-300
+           min-h-[52px] flex items-center justify-center;
+  }
+
+  .btn-small {
+    @apply px-6 py-3 bg-amber-400 text-white font-medium rounded-full
+           hover:bg-amber-500 transition-all duration-300
+           shadow-md hover:shadow-lg
+           min-h-[48px] flex items-center justify-center;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl lg:text-5xl font-bold text-amber-900 mb-4;
+  }
+
+  .section-subtitle {
+    @apply text-lg text-charcoal mb-8 max-w-2xl;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-lg overflow-hidden
+           hover:shadow-2xl transition-all duration-300
+           transform hover:-translate-y-1;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 border border-royal-700 rounded-lg
+           focus:outline-none focus:ring-2 focus:ring-amber-400
+           focus:border-transparent transition-all duration-300;
+  }
+
+  .soft-spacing {
+    @apply py-24 md:py-32;
+  }
+
+  .elegant-hover {
+    @apply transition-all duration-500 hover:shadow-xl hover:shadow-amber-100/40;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-amber-400 to-gold-500;
+  }
+
+  .accent-border {
+    @apply border border-amber-400;
+  }
+
+  .animate-shimmer {
+    animation: shimmer 2s infinite;
+  }
+
+  @keyframes shimmer {
+    0% {
+      transform: translateX(-100%);
+    }
+    100% {
+      transform: translateX(100%);
+    }
+  }
+}
+
+/* === ENHANCED FOOTER STYLING === */
+footer {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #fcd34d;
+}
+
+footer h1,
+footer h2,
+footer h3,
+footer h4,
+footer h5,
+footer h6 {
+  color: #fbbf24;
+  font-family: "Playfair Display", serif;
+}
+
+footer a {
+  color: #fcd34d;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #fbbf24;
+}
+
+footer p,
+footer span,
+footer li {
+  color: #fcd34d;
+}
+
+/* === SCROLLBAR STYLING === */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* === SMOOTH TRANSITIONS === */
+/* Removed global transition to prevent scroll interference */
+/* Transitions are applied only to specific elements */
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+main {
+  overflow-x: hidden;
+}
+
